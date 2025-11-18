@@ -1,0 +1,2 @@
+# Shaxbozbek
+Virtualizatsiya
